@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Health Mate</string>
+    <string name="greeting">Hello, User!</string>
+    <string name="date">Wednesday, May 7, 2025</string>
+    <string name="blank_data">----</string>
+    <string name="see_all">See All</string>
+    <string name="diet_task">Food &amp; Task</string>
+    <string name="tictacktoe">TicTacToe</string>
+    <string name="reset_c">Reset Current Game</string>
+    <string name="reset_f">Reset Full Game (Scores + Board)</string>
+    <string name="add_prescription">Add Prescription</string>
+    <string-array name="meal_types">
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Dinner</item>
+        <item>Snack</item>
+    </string-array>
+    <string-array name="medication_types">
+        <item>Antibiotic</item>
+        <item>Painkiller</item>
+        <item>Vitamins</item>
+        <item>Antihistamine</item>
+        <item>Other</item>
+    </string-array>
+    <string name="blood_pressure_hint">Enter BP</string>
+</resources>
